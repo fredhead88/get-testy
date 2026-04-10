@@ -34,7 +34,7 @@ This skill was built to minimize token burn during testing:
 ### Option A: Install script
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/get-testy.git
+git clone https://github.com/fredhead88/get-testy.git
 cd get-testy
 ./install.sh
 ```
