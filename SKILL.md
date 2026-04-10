@@ -1,11 +1,11 @@
 ---
-name: thorough-test
-description: Use when a feature, page, or component has been built or modified and needs comprehensive testing before the user manually reviews it. Invoke when user says "test this", "check what you built", "make sure it works", "QA this", or after completing an implementation.
+name: get-testy
+description: Use when a feature, page, or component has been built or modified and needs comprehensive testing before the user manually reviews it. Invoke when user says "test this", "check what you built", "make sure it works", "QA this", "get testy", or after completing an implementation.
 ---
 
-Base directory for this skill: ~/.claude/skills/thorough-test
+Base directory for this skill: ~/.claude/skills/get-testy
 
-# Thorough Test
+# Get Testy
 
 Exhaustively test what you just built. Simulate a QA team combing through every interaction. Report everything broken before the user has to touch it.
 

@@ -1,6 +1,6 @@
-# Thorough Test — Claude Code QA Skill
+# Get Testy — Claude Code QA Skill
 
-A Claude Code skill that turns Claude into a 5-person QA team. After you build something, say "test this" and it systematically tests functional behavior, visual layout, accessibility, security, and resilience — then hands you a bug report.
+A Claude Code skill that turns Claude into a 5-person QA team. After you build something, say "get testy" and it systematically tests functional behavior, visual layout, accessibility, security, and resilience — then hands you a bug report.
 
 ## What it does
 
@@ -34,22 +34,22 @@ This skill was built to minimize token burn during testing:
 ### Option A: Install script
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/thorough-test-skill.git
-cd thorough-test-skill
+git clone https://github.com/YOUR_USERNAME/get-testy.git
+cd get-testy
 ./install.sh
 ```
 
 ### Option B: Manual
 
 ```bash
-mkdir -p ~/.claude/skills/thorough-test/reference
-cp SKILL.md ~/.claude/skills/thorough-test/
-cp reference/*.md ~/.claude/skills/thorough-test/reference/
+mkdir -p ~/.claude/skills/get-testy/reference
+cp SKILL.md ~/.claude/skills/get-testy/
+cp reference/*.md ~/.claude/skills/get-testy/reference/
 ```
 
-Then update the `Base directory` line in `~/.claude/skills/thorough-test/SKILL.md` to match your path:
+Then update the `Base directory` line in `~/.claude/skills/get-testy/SKILL.md` to match your path:
 ```
-Base directory for this skill: /Users/YOUR_USERNAME/.claude/skills/thorough-test
+Base directory for this skill: /Users/YOUR_USERNAME/.claude/skills/get-testy
 ```
 
 ### Configure Playwright MCP
@@ -75,7 +75,7 @@ After building or modifying a feature, just say:
 test this
 ```
 
-or any of: `QA this`, `check what you built`, `make sure it works`, `thorough test`
+or any of: `get testy`, `QA this`, `check what you built`, `make sure it works`
 
 Claude will scan your app, recommend a test tier, and ask you to pick Quick (1), Standard (2), or Full (3). Then it runs.
 
@@ -95,7 +95,7 @@ Claude will scan your app, recommend a test tier, and ask you to pick Quick (1),
 ## File structure
 
 ```
-~/.claude/skills/thorough-test/
+~/.claude/skills/get-testy/
   SKILL.md                              # Core skill (always loaded, ~1,500 words)
   reference/
     data-boundaries.md                  # Loaded for Standard + Full

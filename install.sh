@@ -1,7 +1,7 @@
 #!/bin/bash
-# Install thorough-test skill for Claude Code
+# Install get-testy skill for Claude Code
 
-SKILL_DIR="$HOME/.claude/skills/thorough-test"
+SKILL_DIR="$HOME/.claude/skills/get-testy"
 
 # Create skill directory
 mkdir -p "$SKILL_DIR/reference"
